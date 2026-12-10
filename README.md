@@ -33,7 +33,7 @@ Scripts invoke Astro through Node because the project folder contains a colon, w
 - FAQs use native disclosure elements. The mobile menu supports Escape, focus restoration, outside-click dismissal, and closing after choosing a link.
 - Unique titles, descriptions, canonical URLs, visible audience-page updated dates, Organization/WebSite structured data, and internal-page breadcrumbs are implemented.
 - No local payments, patient records, or email delivery are implemented.
-- Search indexing is on. The sitewide `noindex, nofollow` was removed on December 10, 2026 at Bryan's request, with the site live on conciergehealthexperts.com; `public/robots.txt` allows crawling. No sitemap exists yet.
+- Search indexing is on. The sitewide `noindex, nofollow` was removed on December 10, 2026 at Bryan's request, with the site live on conciergehealthexperts.com; `public/robots.txt` allows crawling. `@astrojs/sitemap` generates `/sitemap-index.xml`, and the canonical domain is the `www` address the live site redirects to.
 
 ## Source records
 

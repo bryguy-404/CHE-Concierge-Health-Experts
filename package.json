@@ -10,6 +10,7 @@
     "check": "node ./node_modules/astro/bin/astro.mjs check"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
     "@fontsource-variable/inter": "latest",
     "@fontsource-variable/sora": "latest",
     "astro": "latest"
